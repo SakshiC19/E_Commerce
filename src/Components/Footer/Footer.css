@@ -52,3 +52,22 @@
     height:3px;
     background:#c7c7c7;
 }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .footer { gap: 32px; }
+  .footer-logo p { font-size: 36px; }
+  .footer-links { gap: 32px; font-size: 18px; flex-wrap: wrap; }
+}
+@media (max-width: 768px) {
+  .footer { gap: 24px; padding: 0 var(--container-padding); }
+  .footer-logo p { font-size: 28px; }
+  .footer-links { gap: 16px; font-size: 16px; justify-content: center; }
+  .footer-socials-icon { gap: 12px; }
+  .footer-icons-container { padding: 8px; }
+  .footer-logo img { max-width: 140px; height: auto; }
+  .footer-copyright { font-size: 16px; }
+}
+@media (max-width: 480px) {
+  .footer-logo p { font-size: 22px; }
+}

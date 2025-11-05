@@ -26,3 +26,14 @@
     padding: 48px;
     padding-bottom: 70px;
 }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .descriptionbox { margin: 80px 60px; }
+}
+@media (max-width: 768px) {
+  .descriptionbox { margin: 40px var(--container-padding); }
+  .descriptionbox-navigator { flex-wrap: wrap; gap: 8px; }
+  .descriptionbox-nav-box { width: auto; min-width: 140px; height: 56px; padding: 0 12px; font-size: 14px; }
+  .descriptionbox-description { padding: 24px; }
+}

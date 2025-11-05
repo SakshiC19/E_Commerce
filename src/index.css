@@ -16,3 +16,21 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Global responsive defaults */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+img, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+:root {
+  --container-padding: 16px;
+  --max-content-width: 1200px;
+}

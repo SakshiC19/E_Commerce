@@ -22,3 +22,15 @@
     margin-top:50px;
     gap:30px;
 }
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .collections { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (max-width: 900px) {
+  .new-collections h1 { font-size: 36px; }
+  .collections { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .collections { grid-template-columns: 1fr; }
+}

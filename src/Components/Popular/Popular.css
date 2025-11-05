@@ -2,8 +2,8 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap:10px;
-    height: 90vh;
+    gap:20px;
+    min-height: 50vh;
 }
 
 .popular h1{
@@ -20,5 +20,23 @@
 .popular-item{
     margin-top:50px;
     display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap:30px;
+}
+
+/* Desktop spacing: create consistent gap from Hero to Popular */
+@media (min-width: 1024px) {
+  .popular {
+    margin-top: 80px; /* push heading down on desktop */
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .popular h1 { font-size: 36px; }
+}
+@media (max-width: 600px) {
+  .popular { min-height: auto; }
+  .popular h1 { font-size: 28px; }
 }

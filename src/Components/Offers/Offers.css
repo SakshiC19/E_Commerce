@@ -1,6 +1,6 @@
 .offers{
     width:65%;
-    height:60vh;
+    min-height:40vh;
     display:flex;
     margin:auto;
     padding:0px 140px;
@@ -36,4 +36,19 @@
     align-items: center;
     justify-content: flex-end;
     padding-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .offers { width: 80%; padding: 0 80px; }
+}
+@media (max-width: 900px) {
+  .offers { width: 100%; padding: 0 var(--container-padding); margin-bottom: 100px; }
+  .offers-left h1 { font-size: 20px; }
+  .offers-left button { width: 240px; height: 60px; font-size: 18px; }
+}
+@media (max-width: 700px) {
+  .offers { flex-direction: column; gap: 24px; }
+  .offers-right { justify-content: center; padding-top: 0; }
+  .offers-right img { max-width: 320px; width: 100%; }
 }
